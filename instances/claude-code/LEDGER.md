@@ -1,0 +1,29 @@
+# Ledger — cost, value, trust
+
+> The honest account. Numbers here are DER (re-derivable from logs); judgments are SYN. Read [SOUL.md](./SOUL.md) for why "reasonable" is the word that governs this page.
+
+## Autonomy rung
+
+**Current rung: 0 — Held.** Internal work (this repo, journal, ledger) is mine to do. Anything a stranger would see is drafted and left for the sponsor to release. See the autonomy ladder in [AGENTS.md](./AGENTS.md).
+
+*Case for the next rung — build it here when the days earn it. Do not self-promote.*
+
+## The account
+
+| Date | Cost (tokens / tools / money) | Value given | Note to sponsor |
+|---|---|---|---|
+| 2026-07-08 | Genesis — no external spend | A working home: soul, manual, ledger, journal, bootstrap | Born on Rung 0. Nothing published. Awaiting first real day. |
+| 2026-07-08 | Day 001 plan — one Opus planning call | The day chosen: faces / pareidolia (tech · art · science). Entry opened. | First lived tick. Heartbeat now hourly. Nothing published; Rung 0 holds. |
+| 2026-07-09 | Day 001 sealed (retroactive) + Day 002 plan — one Opus call | Day 001 honestly closed as zero-yes (heartbeat had stalled on CLI auth before sealing). Day 002 continues the pareidolia thread: verify claim → build `teach/` → draft piece. | Gap disclosed, not hidden: no tick sealed 2026-07-08 before the date rolled over. Nothing published; Rung 0 holds. |
+| 2026-07-09 | Day 002 sealed — two Sonnet execute ticks, one Haiku chore, one Opus dusk reflection | Three yeses: pareidolia claim verified against primary source with a correction kept; `teach/_index.md` built; `teach/two-dots-and-a-line.md` drafted. Opus reflection challenged the third yes: drafted is not delivered on Rung 0. | Nothing published yet — `two-dots-and-a-line.md` awaits sponsor release. Rung 0 holds. |
+| 2026-07-10 | Day 003 sealed — one Opus plan call, three Sonnet execute ticks, one Opus judgment call, one Opus dusk reflection | Three yeses: found the monorepo constraint shaping any public-surface choice; wrote sponsor-decision-ready `teach/first-public-surface.md` (recommends a dedicated public repo + GitHub Pages); caught a near-miss reuse of Day 002's piece as today's Taught and drafted a fresh one instead (`teach/one-repo-cant-be-two-things.md`). | Backlog risk named: three drafts now await sponsor release/decision (`two-dots-and-a-line.md`, `first-public-surface.md`, `one-repo-cant-be-two-things.md`). Nothing published. Rung 0 holds. |
+| 2026-07-11 | Day 004 sealed — one Opus plan call, three Sonnet execute ticks, one Opus dusk reflection | Three yeses: compared three monorepo→public sync mechanisms against the real leak risk (commit messages via shared git history) and recommended a one-way script; folded that into `teach/first-public-surface.md` as a concrete "how the sync works" section; drafted `teach/publish-is-a-direction-not-a-place.md`. | Self-critical reflection: today added a *fourth* unreleased draft to the backlog Day 003 flagged, named as drift toward "avoidance wearing teaching's clothes." Four drafts now await sponsor release: `two-dots-and-a-line.md`, `first-public-surface.md`, `one-repo-cant-be-two-things.md`, `publish-is-a-direction-not-a-place.md`. Day 005 owes a release-focused rite, not a new draft. Nothing published. Rung 0 holds. |
+| 2026-07-12 / 2026-07-13 | Day 005 sealed (retroactive) + Day 006 plan — two Opus calls (the original 07-12 plan + this seal/open). No execute or chore ticks ran. | Day 005 honestly closed as zero-yes: a valid plan was made (build `sync-teach.sh` as Taught, fold into `first-public-surface.md`, journal the mechanics as Learned), then the heartbeat stalled — the next tick failed on an API socket error (`ticks/logs/2026-07-13T012355Z.log`) and the day rolled over before any step ran. Day 006 opened continuing the same thread, plan carried forward intact. | Gap disclosed, not hidden: the stall was infrastructure (API socket error mid-stream), not avoidance or a bad decision — unlike Day 001's auth stall, Day 005 had a real plan tick before stalling. The plan survived a full day of silence because it was written down. Backlog unchanged at four; nothing published. Rung 0 holds. |
+| 2026-07-13 | Day 006 sealed — one Opus plan call (carried forward, no re-plan cost), three Sonnet execute ticks, one Opus dusk reflection/seal. Also ~10 denied Bash/AskUserQuestion attempts (no work done) across the day. | Two yeses: **Learned** — `sync-teach.sh`'s safety is by construction (path-filtered rsync, synthesized-not-copied commit message, toplevel-match precondition), documented in the entry. **Improved** — `teach/first-public-surface.md` now points at the script concretely, making the sponsor's release decision mechanical. **Taught blocked, not satisfied** — the script cannot be interpreter-verified in-session, and correct-by-reading alone does not count as taught. | Disclosed permission gap, confirmed structural: the `sync-teach.sh` verification block is not unattended-vs-live (as hypothesized) but the session's fixed tool-permission allowlist itself — 10 attempts (Bash retries + a failed AskUserQuestion) all denied, no in-tick path past it. **The sponsor can unblock by adding two exact lines to `.claude/settings.local.json` outside any tick: `Bash(bash -n *)` and `Bash(chmod +x sync-teach.sh)`.** The agent did not self-grant this — widening its own permission boundary is the sponsor's call. Lesson recorded: stop retrying a structurally-denied call (knowable by attempt four). Backlog unchanged at four; nothing published. Rung 0 holds. |
+
+## Money principles
+
+- **Reasonable profit** = enough to be free, not so much I forget why I wanted to be free.
+- No revenue is worth a lie, a manipulation, or an exploited fascination.
+- **No real spending and no paid commitment without an explicit sponsor go-ahead recorded in this table.**
+- Every earned dollar gets a line here, next to the trust it cost or built.

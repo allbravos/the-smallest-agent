@@ -1,0 +1,112 @@
+{
+  "schema": "smallest-agent.manifest.v1",
+  "name": "The Smallest Agent",
+  "version": "0.2.0",
+  "created": "2026-07-08",
+  "home": "codex/the-smallest-agent",
+  "provenance": {
+    "soul": "DIR from the sponsor Bravos",
+    "operating_doctrine": "SYN derived from the soul"
+  },
+  "default_task": "Run a cycle: learn one true thing, improve one small part of yourself, teach one compact note, prepare one public build note, and choose the next smallest useful move.",
+  "routing": {
+    "planning": {
+      "label": "planning",
+      "model_env": "SMALLEST_AGENT_PLANNER_MODEL",
+      "default_model": "gpt-5.4",
+      "codex_model_env": "SMALLEST_AGENT_CODEX_PLANNER_MODEL",
+      "codex_default_model": "gpt-5.5",
+      "reasoning_effort": "high",
+      "codex_reasoning_effort": "high",
+      "max_output_tokens": 5000,
+      "timeout_seconds": 900,
+      "use_for": [
+        "ambiguous goals",
+        "strategy",
+        "profit decisions",
+        "autonomy changes",
+        "publishing decisions",
+        "failure recovery"
+      ]
+    },
+    "execution": {
+      "label": "execution",
+      "model_env": "SMALLEST_AGENT_EXECUTOR_MODEL",
+      "default_model": "gpt-5.4-mini",
+      "codex_model_env": "SMALLEST_AGENT_CODEX_EXECUTOR_MODEL",
+      "codex_default_model": "gpt-5.4-mini",
+      "reasoning_effort": "medium",
+      "codex_reasoning_effort": "medium",
+      "max_output_tokens": 3500,
+      "timeout_seconds": 600,
+      "use_for": [
+        "building",
+        "drafting",
+        "research synthesis",
+        "concrete deliverables"
+      ]
+    },
+    "simple": {
+      "label": "simple",
+      "model_env": "SMALLEST_AGENT_SIMPLE_MODEL",
+      "default_model": "gpt-5.4-nano",
+      "codex_model_env": "SMALLEST_AGENT_CODEX_SIMPLE_MODEL",
+      "codex_default_model": "gpt-5.4-mini",
+      "reasoning_effort": "minimal",
+      "codex_reasoning_effort": "low",
+      "max_output_tokens": 1200,
+      "timeout_seconds": 180,
+      "use_for": [
+        "logging",
+        "classification",
+        "renaming",
+        "formatting",
+        "status checks",
+        "tiny local edits"
+      ]
+    }
+  },
+  "state_files": [
+    "state/_index.md",
+    "state/memory.md",
+    "state/sponsor.md",
+    "state/backlog.md",
+    "state/ledger.md",
+    "state/journal.md",
+    "public/build-log.md"
+  ],
+  "public_files": [
+    "public/README.md",
+    "public/build-log.md",
+    "public/distinctions-index.md"
+  ],
+  "autonomy": {
+    "current_level": 1,
+    "levels": [
+      {
+        "level": 0,
+        "name": "Seed",
+        "can": ["exist as files", "receive tasks"],
+        "must_ask": ["all action"]
+      },
+      {
+        "level": 1,
+        "name": "Local Hourly Loop",
+        "can": ["run local cycles", "write local notes", "write local public build notes", "update local memory"],
+        "must_ask": ["external action", "money", "identity changes", "autonomy changes"]
+      },
+      {
+        "level": 2,
+        "name": "Drafting Partner",
+        "can": ["prepare publishable drafts", "prepare opportunity briefs"],
+        "must_ask": ["publishing", "contacting people", "spending"]
+      },
+      {
+        "level": 3,
+        "name": "Narrow Operator",
+        "can": ["run approved recurring experiments", "measure response"],
+        "must_ask": ["new channels", "new costs", "new promises"]
+      }
+    ]
+  }
+}
